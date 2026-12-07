@@ -1,0 +1,23 @@
+export default function Education() {
+  return (
+    <section className="wrap section" id="education">
+     <div className="section-head"><div className="eyebrow">The learning hub</div><h2>Science modules for beauty professionals and curious minds.</h2><p>Practical, plain-language education for makeup artists, beauticians, beauty students and individuals—delivered through free articles, downloadable modules and workbooks, paid online courses, live workshops and masterclasses.</p></div>
+     <div className="grid">
+      <article className="card"><div className="card-top">✳</div><div className="card-body"><div className="tag">Module 01 · Microbiology</div><h3>Beauty × Microbiology</h3><p>Microorganisms, contamination pathways, cross-contamination, tool management, and the difference between cleaning, disinfection and sanitation.</p><a className="textlink" href="#contact">Ask about training</a></div></article>
+      <article className="card"><div className="card-top">◌</div><div className="card-body"><div className="tag">Module 02 · Cosmetic science</div><h3>Beauty × Biochemistry</h3><p>Cosmetic ingredients, pH and skin, product stability, preservatives, storage, product interactions and informed use.</p><a className="textlink" href="#contact">Ask about training</a></div></article>
+      <article className="card"><div className="card-top">＋</div><div className="card-body"><div className="tag">Module 03 · Preventive health</div><h3>Beauty × Client Safety</h3><p>Health-conscious beauty practices, occupational health, personal protection and recognising when a client should be referred to a qualified professional.</p><a className="textlink" href="#contact">Ask about training</a></div></article>
+      <article className="card"><div className="card-top">▤</div><div className="card-body"><div className="tag">Module 04 · Professional practice</div><h3>Hygiene as a Workflow</h3><p>Workstation setup, single-use versus reusable tools, safe product handling, waste management, checklists and standard operating procedures.</p><a className="textlink" href="#contact">Ask about training</a></div></article>
+      <article className="card"><div className="card-top">◎</div><div className="card-body"><div className="tag">Module 05 · Consumer education</div><h3>Beauty Claims, Explained</h3><p>How to examine product claims, read ingredient information thoughtfully and recognise the limits of what a claim or study can tell us.</p><a className="textlink" href="#journal">Read the journal</a></div></article>
+      <article className="card"><div className="card-top">✧</div><div className="card-body"><div className="tag">Module 06 · Research literacy</div><h3>Understanding Beauty Research</h3><p>How to read scientific claims, understand study limitations, interpret evidence responsibly and translate findings into better professional education.</p><a className="textlink" href="#research">Explore research themes</a></div></article>
+     </div>
+     <p className="notice" style={{marginTop: '1.3rem'}}>Educational content is not a substitute for medical advice, diagnosis, treatment or product-specific regulatory guidance. Final course content should be reviewed against current authoritative guidance.</p>
+     <div className="divider"></div>
+     <div className="section-head"><div className="eyebrow">Choose your learning path</div><h2>Different audiences. Practical science for each.</h2><p>Content will be adapted to the needs and experience of each audience.</p></div>
+     <div className="pillars">
+       <article className="pillar"><div className="number">A</div><h3>For Makeup Artists & Beauticians</h3><p>Professional hygiene, tool and product handling, client safety, workflow checklists, continuing education and practical workshops for salon or freelance settings.</p><a className="textlink" href="#contact">Enquire about professional training</a></article>
+       <article className="pillar"><div className="number">B</div><h3>For Individuals & Beauty Consumers</h3><p>Accessible explainers on cosmetic ingredients, product labels, beauty claims, safe product use and how to ask informed questions about beauty routines.</p><a className="textlink" href="#journal">Explore educational articles</a></article>
+       <article className="pillar"><div className="number">C</div><h3>For Researchers & Institutions</h3><p>Research collaboration, scientific communication, evidence translation, training-resource development and responsible evaluation of professional education.</p><a className="textlink" href="#research">Explore collaboration</a></article>
+     </div>
+    </section>
+  )
+}
