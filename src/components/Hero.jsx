@@ -11,7 +11,7 @@ export default function Hero() {
       </div>
       <div className="hero-art" role="img" aria-label="Abstract editorial artwork representing beauty and science">
         <div className="orb"></div><div className="molecule"></div>
-        <div className="art-label"><small>Beauty × Health × Science</small>Beautiful practice.<br />Evidence-led thinking.</div>
+        <div className="art-label"><small>Beauty × Health × Science × Artistry</small>Beautiful practice.<br />Evidence-led thinking.</div>
       </div>
     </section>
   )
